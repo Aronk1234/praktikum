@@ -5,12 +5,14 @@
 *.synctex.gz
 *.fdb_latexmk
 *.pdf
+!slika.pdf
 *.tex
 !magic.tex
+!matematika.tex
 *.jpg
 *.bib
 *.md
 *.blg
 *.bbl
 *.toc
-
+*.synctex(busy)
